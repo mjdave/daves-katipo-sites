@@ -140,7 +140,7 @@ updateHighScores = function()
 
     if(scores and table.count(scores) > 0)
     {
-        listView = highScoreContentView.addView({type = "view"})
+        listView = highScoreContentView.addView({type = "scrollView"})
         highScoreContentView.listView = listView
         
         scoreIndex = 1

@@ -237,8 +237,8 @@ setGoalPos = function(card, goalPos, goalRotation)
             card.frontView.goalPosUpdateSet = true
             newUpdateFunc = function(dt)
             {
-                card.frontView.pos = card.frontView.pos + (card.goalPos - card.frontView.pos) * math.min(dt * 20, 1)
-                card.rotationAngle = card.rotationAngle + (card.goalRotation - card.rotationAngle) * math.min(dt * 20, 1)
+                card.frontView.pos = card.frontView.pos + (card.goalPos - card.frontView.pos) * math.min(dt * 10, 1)
+                card.rotationAngle = card.rotationAngle + (card.goalRotation - card.rotationAngle) * math.min(dt * 10, 1)
                 card.frontView.rotation = math.rotate(card.rotationAngle,vec3(0,0,1))
                 if(math.length2(card.frontView.pos - card.goalPos) < 0.001)
                 {

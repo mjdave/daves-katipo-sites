@@ -318,13 +318,13 @@ clearBoard = function()
                 char = string.subString(tryWord, x, 1)
                 textView.text = string.upper(char)
 
-                if(string.length(tryWord) < 5)
+                scoreColorGridRow = scoreColorGrid[y]
+                if(!scoreColorGridRow or string.length(tryWord) < 5)
                 {
                     squareView.color = scene.squareSetColor
                 }
                 else
                 {
-                    scoreColorGridRow = scoreColorGrid[y]
                     color = scoreColorGridRow[x]
                     charColors[char] = color
                     if(color == 1)
